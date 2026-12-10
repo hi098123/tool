@@ -1,1 +1,0 @@
-Detect-It-Easy (MIT) https://github.com/horsicq/Detect-It-Easy
